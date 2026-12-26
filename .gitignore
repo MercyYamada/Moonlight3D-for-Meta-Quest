@@ -1,0 +1,27 @@
+# 署名鍵とパスワード。絶対に公開しない
+*.jks
+*.keystore
+keystore.properties
+
+# ビルドでできる物、端末ごとの設定
+*.iml
+*.apk
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+build/
+.cxx/
+.externalNativeBuild/
+.kotlin/
+captures/
+
+# tools/build_openssl.sh で作る物
+/app/src/main/cpp/third_party/openssl/
+/openssl-build-work/
+
+hs_err_pid*.log
+replay_pid*.log
+fov_results*.txt
+local.properties
+.idea/

@@ -1,0 +1,130 @@
+Moonlight3D for Meta Quest - third-party software notices
+
+Moonlight3D for Meta Quest is Copyright (C) 2026 Mercy and is distributed under
+the GNU General Public License version 3 (GPL-3.0.txt). It contains the software
+listed below. Full texts of GPL-3.0 and Apache-2.0 are in GPL-3.0.txt and
+Apache-2.0.txt next to this file.
+
+==============================================================================
+moonlight-common-c (unmodified, commit b4ee1cea3d19e13c0b37c26585e6b1ee174effcb)
+https://github.com/moonlight-stream/moonlight-common-c
+==============================================================================
+
+Copyright (C) the Moonlight project contributors.
+Licensed under GPL-3.0. See GPL-3.0.txt.
+
+==============================================================================
+ENet (moonlight-stream fork, commit 98dbb897ac4a7208038e0782cddedf89dcf0723a)
+https://github.com/cgutman/enet
+==============================================================================
+
+Copyright (c) 2002-2020 Lee Salzman
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+==============================================================================
+nanors, including the bundled oblas (commit a9b1636f9c98dbfdd0daeaf6982ccd24d1c30f29)
+https://github.com/sleepybishop/nanors
+==============================================================================
+
+MIT License
+
+Copyright (c) 2021 Joseph Calderon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+OpenSSL 3.5.10
+https://openssl-library.org/
+==============================================================================
+
+Copyright (c) 1998-2026 The OpenSSL Project Authors. All rights reserved.
+Licensed under Apache-2.0. See Apache-2.0.txt.
+
+==============================================================================
+OpenXR loader and headers 1.1.63
+https://github.com/KhronosGroup/OpenXR-SDK
+==============================================================================
+
+Copyright (c) 2017-2026 The Khronos Group Inc.
+Copyright (c) Valve Corporation, LunarG, Inc., Collabora, Ltd. and other contributors.
+Licensed under Apache-2.0 OR MIT; used here under Apache-2.0. See Apache-2.0.txt.
+The loader may include JsonCpp (Baptiste Lepilleur and The JsonCpp Authors, MIT / public domain).
+
+==============================================================================
+Android NDK: native_app_glue and LLVM libc++
+https://android.googlesource.com/platform/ndk/
+==============================================================================
+
+native_app_glue: Copyright (C) 2010 The Android Open Source Project, Apache-2.0.
+libc++: the LLVM Project contributors, Apache-2.0 WITH LLVM-exception.
+See Apache-2.0.txt.
+
+==============================================================================
+cgltf 1.15 (commit 85cd62382dfea638278962690cf515023f33ed00)
+https://github.com/jkuhlmann/cgltf
+==============================================================================
+
+Copyright (c) 2018-2021 Johannes Kuhlmann
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+stb_image 2.34 (commit 21866938dc8288aec83f31bb02e655a0d3847cd7), used under the MIT License
+https://github.com/nothings/stb
+==============================================================================
+
+ALTERNATIVE A - MIT License
+Copyright (c) 2017 Sean Barrett
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
