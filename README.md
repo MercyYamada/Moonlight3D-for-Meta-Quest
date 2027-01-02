@@ -82,6 +82,10 @@ adb push my_room.glb /sdcard/Android/data/dev.mercy.moonlight3dformetaquest/file
 ```
 adb shell appops set --uid dev.mercy.moonlight3dformetaquest MANAGE_EXTERNAL_STORAGE allow
 ```
+[glb_samples](glb_samples) に、見本の `simple.glb` と、元の Blender ファイル `simple.blend` があります。
+目印の付け方の参考にしてください。サンプルのライセンスも GPL v3 です。
+ただし、空の画像 `NightSkyHDRI002` は [ambientCG.com](https://ambientcg.com/view?id=NightSkyHDRI002) の素材で、CC0 です。
+
 
 ## 安全について
 
